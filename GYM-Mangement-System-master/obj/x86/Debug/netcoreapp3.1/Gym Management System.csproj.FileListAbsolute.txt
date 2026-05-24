@@ -1,0 +1,139 @@
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.exe
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.deps.json
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.runtimeconfig.json
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.runtimeconfig.dev.json
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Gym Management System.pdb
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\CommonServiceLocator.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Prism.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\Prism.Wpf.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\System.Windows.Interactivity.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\System.Data.SqlClient.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+G:\NSBM\Project\Gym Management System\bin\x86\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MainWindow.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Admin_auth.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Dashboard.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Delete_Members.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\ForgotPassword.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\InstructorProfile.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Login.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MainWindow.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MemberMenu.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MsgProfile.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\NewRegistration.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Register.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Update_Members.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\View_Members.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\App.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System_MarkupCompile.cache
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System_MarkupCompile.lref
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Admin_auth.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Dashboard.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Delete_Members.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\ForgotPassword.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\InstructorProfile.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Login.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MemberMenu.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\MsgProfile.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\NewRegistration.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Register.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Update_Members.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\View_Members.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.g.resources
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.AssemblyInfoInputs.cache
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.AssemblyInfo.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.csproj.CoreCompileInputs.cache
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.csproj.CopyComplete
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.dll
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.pdb
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.genruntimeconfig.cache
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Gym Management System.csprojAssemblyReference.cache
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\ChatBot_Loader.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\ChatBot_Loader.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\InstructorMenu.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\InstructorMenu.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\View_Instructors.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\View_Instructors.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Update_Instructors.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Update_Instructors.baml
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Delete_Instructors.g.cs
+G:\NSBM\Project\Gym Management System\obj\x86\Debug\netcoreapp3.1\Delete_Instructors.baml
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.exe
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.deps.json
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.runtimeconfig.json
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.runtimeconfig.dev.json
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Gym Management System.pdb
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\CommonServiceLocator.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Prism.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\Prism.Wpf.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\System.Windows.Interactivity.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\System.Data.SqlClient.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\user\GYM-Mangement-System-master\bin\x86\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.csproj.AssemblyReference.cache
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MainWindow.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Admin_auth.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\ChatBot_Loader.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Dashboard.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Instructors.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Members.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\ForgotPassword.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\InstructorMenu.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\InstructorProfile.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Login.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MainWindow.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MemberMenu.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MsgProfile.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\NewRegistration.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Register.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Instructors.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Members.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Instructors.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Members.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\App.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System_MarkupCompile.cache
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System_MarkupCompile.lref
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Admin_auth.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\ChatBot_Loader.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Dashboard.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Instructors.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Members.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\ForgotPassword.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\InstructorMenu.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\InstructorProfile.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Login.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MemberMenu.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\MsgProfile.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\NewRegistration.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Register.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Instructors.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Members.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Instructors.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Members.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.g.resources
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.AssemblyInfoInputs.cache
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.AssemblyInfo.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.csproj.CoreCompileInputs.cache
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.csproj.CopyComplete
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.dll
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.pdb
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Gym Management System.genruntimeconfig.cache
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Equipment.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Register_Equipment.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Equipment.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Equipment.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\EquipmentMenu.g.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Delete_Equipment.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Register_Equipment.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\Update_Equipment.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\View_Equipment.baml
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\EquipmentMenu.baml

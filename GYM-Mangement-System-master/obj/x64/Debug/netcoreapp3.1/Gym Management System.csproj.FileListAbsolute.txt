@@ -1,0 +1,4 @@
+G:\NSBM\Project\Gym Management System\bin\x64\Debug\netcoreapp3.1\Gym Management System.exe
+G:\NSBM\Project\Gym Management System\bin\x64\Debug\netcoreapp3.1\Gym Management System.dll
+G:\NSBM\Project\Gym Management System\bin\x64\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+G:\NSBM\Project\Gym Management System\bin\x64\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll

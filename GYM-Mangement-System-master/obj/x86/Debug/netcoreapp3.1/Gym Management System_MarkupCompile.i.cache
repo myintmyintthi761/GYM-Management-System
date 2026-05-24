@@ -1,0 +1,20 @@
+﻿Gym Management System
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\user\GYM-Mangement-System-master\obj\x86\Debug\netcoreapp3.1\
+Gym_Management_System
+none
+false
+TRACE;DEBUG;NETCOREAPP;NETCOREAPP3_1;
+C:\Users\user\GYM-Mangement-System-master\App.xaml
+23-1473315182
+
+28788018352
+197-1382485841
+Admin_auth.xaml;ChatBot_Loader.xaml;Dashboard.xaml;Delete_Equipment.xaml;Delete_Instructors.xaml;Delete_Members.xaml;EquipmentMenu.xaml;ForgotPassword.xaml;InstructorMenu.xaml;InstructorProfile.xaml;Login.xaml;MainWindow.xaml;MemberMenu.xaml;MsgProfile.xaml;NewRegistration.xaml;Register.xaml;Register_Equipment.xaml;Update_Equipment.xaml;Update_Instructors.xaml;Update_Members.xaml;View_Equipment.xaml;View_Instructors.xaml;View_Members.xaml;
+
+True
+
